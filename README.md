@@ -32,6 +32,10 @@ A completed Windows Event Forwarding lab in which I configured a Windows Event C
 8. Generated controlled test events.
 9. Confirmed that the events appeared centrally with source-computer details.
 
+## Repairs and remediation performed
+
+The first validation cycle did not produce all expected forwarded events. I corrected the source configuration, subscription scope and event filter used in the lab, refreshed the affected computer policy and generated controlled test events again. I then reviewed the collector operational log and confirmed that the expected events arrived with the correct source details.
+
 ## Validation commands
 
 ```cmd
@@ -76,6 +80,8 @@ The collector successfully received the selected Windows events from the configu
 - No real event records or user identifiers are included.
 - All environment-specific values are generalized.
 - The lab was completed in a controlled non-production environment.
+
+**This was tested by me to be working. User experience may vary.**
 
 ## Author
 
